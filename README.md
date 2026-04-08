@@ -6,7 +6,7 @@ A powerful custom encryption library for Python — built from scratch, no depen
 
 ## Installation
 
-Drop the `xploitenc/` folder into your project and import it.
+Install `xploitenc` via pip 
 
 ```bash
 pip install xploitenc
