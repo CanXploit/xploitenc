@@ -9,8 +9,7 @@ A powerful custom encryption library for Python — built from scratch, no depen
 Drop the `xploitenc/` folder into your project and import it.
 
 ```bash
-# No pip install needed
-cp -r xploitenc/ your_project/
+pip install xploitenc
 ```
 
 ---
